@@ -1,6 +1,6 @@
 # Presentación en Gamma
 
-- **Enlace público de Gamma:**
+- **Enlace público de Gamma:** [( https://gamma.app/docs/Lodge-Selva-viabilidad-y-reglas-para-crecer-tk9anaob42tkal4)]
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (módulo, nombre, tecnicatura)
